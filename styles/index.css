@@ -4,7 +4,6 @@ header {
   position: relative;
   overflow: hidden;
   padding: 40px 165px 75px 165px;
-
 }
 .circle {
   position: absolute;
@@ -31,10 +30,10 @@ header {
   /* background-color: blue; */
   margin-top: 74px;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
   padding-right: 95px;
-  
+
   .header-content-left {
     min-width: 100px;
     /* background-color: aqua; */
@@ -46,24 +45,132 @@ header {
       padding-left: 27px;
       border-radius: 24px;
       margin-top: 21px;
-      input{
+      input {
         border: none;
-    outline: none;
-    
+        outline: none;
       }
-
     }
-    p{
-        margin-left: 27px;
-        margin-top: 14px;
-        
+    p {
+      margin-left: 27px;
+      margin-top: 14px;
     }
   }
   .header-content-rigth {
-    min-width: 100px;
-    background-color: blueviolet;
     width: 263px;
     height: 500px;
-    background-color: black;
+    /* background-color: black;  */
+    background-image: url(../assets/home/desktop/illustration-phone-mockup.svg);
+    background-size: cover;
+    background-size: 135%;
+    background-repeat: no-repeat;
+    background-position: center;
   }
+}
+
+main {
+  position: relative;
+  overflow: hidden;
+}
+
+.partner-section {
+  min-height: 400px;
+  background-color: blanchedalmond;
+  padding: 100px 165px;
+  display: flex;
+  background-color: var(--black);
+  justify-content: space-around;
+  position: relative;
+  overflow: hidden;
+}
+.circle2 {
+  position: absolute;
+  left: -235px;
+  top: -350px;
+}
+.partners-info {
+  min-width: 50px;
+  position: relative;
+  z-index: 1;
+  /* background-color: aqua; */
+  p {
+    max-width: 445px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    color: white;
+  }
+}
+.partners-logos {
+  max-width: 536px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: space-around;
+  gap: 46px;
+  /* background-color: yellowgreen; */
+
+  div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.mainSection {
+  min-height: 500px;
+  /* background-color: --bodyColor; */
+  /* background-color: aquamarine; */
+  padding: 143px 165px 93px 165px;
+}
+.implement {
+  min-height: 200px;
+  /* background-color: blueviolet; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.impLeft {
+  height: 284px;
+  width: 445px;
+  /* background-color: var(--black); */
+  background-image: url(../assets/home/desktop/illustration-easy-to-implement.svg);
+  background-position: center;
+  background-size: cover;
+}
+.impRigth {
+  /* background-color: bisque; */
+  p {
+    max-width: 445px;
+    margin-top: 24px;
+  }
+}
+.uiUx {
+  min-height: 200px;
+  /* background-color: blueviolet; */
+  display: flex;
+  justify-content: space-around;
+  margin-top: 150px;
+  align-items: center;
+  position: relative;
+}
+.uiuxLeft {
+  p {
+    max-width: 445px;
+    margin-top: 24px;
+  }
+}
+.uiuxRight {
+  display: flex;
+  gap: 40px;
+  img {
+    border-radius: 35px;
+  }
+}
+.main-circle {
+  position: absolute;
+  z-index: -1;
+  /* right: -550px; */
+  bottom: 0;
+  top: 900px;
+  right: -390px;
 }
