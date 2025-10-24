@@ -70,6 +70,7 @@ header {
 main {
   position: relative;
   overflow: hidden;
+  padding-bottom: 96px;
 }
 
 .partner-section {
@@ -173,4 +174,68 @@ main {
   bottom: 0;
   top: 900px;
   right: -390px;
+}
+.cards-section {
+  display: flex;
+  justify-content: space-around;
+  min-height: 200px;
+  /* background-color: blue; */
+  padding: 0 165px 96px 165px;
+  .card {
+    width: 350px;
+    min-height: 50px;
+    /* background-color: blanchedalmond; */
+    text-align: center;
+    h3 {
+      margin: 32px 0 3px 0;
+    }
+  }
+}
+.readyTostart {
+  padding: 0 165px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.search {
+  width: 445px;
+  background-color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  padding-left: 27px;
+  border-radius: 24px;
+  /* margin-top: 21px; */
+  input {
+    border: none;
+    outline: none;
+  }
+}
+footer {
+  padding: 31px 165px;
+  background-color: var(--black);
+}
+.nav-div {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+  .nav-icons {
+    margin-left: auto;
+    display: flex;
+    gap: 24px;
+    /* background-color: black; */
+    align-items: center;
+
+    svg {
+      fill: #fff;
+    }
+
+    svg:hover {
+      fill:var(--pinkActives)
+    }
+  }
 }
